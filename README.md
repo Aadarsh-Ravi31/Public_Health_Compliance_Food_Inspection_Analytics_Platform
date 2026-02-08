@@ -68,6 +68,8 @@ The solution is implemented using the **Medallion Architecture (Bronze → Silve
 
 ## 🏗️ Architecture – Medallion Pattern
 
+<img width="1130" height="853" alt="image" src="https://github.com/user-attachments/assets/4479f9ec-2fde-4d8f-9fb9-63872b62aba1" />
+
 ```
 Raw CSV Files
      ↓
