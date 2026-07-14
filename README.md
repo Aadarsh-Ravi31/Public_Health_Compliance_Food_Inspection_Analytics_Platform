@@ -259,3 +259,12 @@ This ensures:
 * Integrate predictive risk modeling
 * Deploy dashboards to Tableau Server / Power BI Service
 * Add alerting for high-risk establishments
+
+---
+
+## 👥 Authors
+
+This project was built collaboratively by:
+
+* **Aadarsh Ravi**
+* **Dhanvardini Rajendran**
